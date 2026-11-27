@@ -30,12 +30,6 @@ If continued, the project will add support especially contour plots, and gradien
 
 ![Browser recording showing a slope change, point insertion and deletion, zoom, and pan](demo.gif)
 
-### Possible project names
-
-- **Canvas Regression Lab** fits the manual experiments with slope, intercept and error.
-- **Fit the Line** emphasizes the central interaction.
-- **Linear Regression Plotter** keeps the existing title and is the clearest description.
-
 ### Setup
 
 Download or clone the repo and open [index.html](../index.html) in a browser. No build step is required.

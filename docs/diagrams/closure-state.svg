@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="402" viewBox="0 0 840 402" role="img" aria-labelledby="title desc">
 <title id="title">Each control retains its own value</title>
 <desc id="desc">An external call enters a public getter or setter. The two controls retain different constructor environments and can update their own values.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#466480"/></marker></defs>
-<rect width="840" height="402" rx="16" fill="#f7f9fc"/>
-<g font-family="Arial, sans-serif" fill="#182e44">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#abbed5"/></marker></defs>
+<rect width="840" height="402" rx="16" fill="#0e1723"/>
+<g font-family="Arial, sans-serif" fill="#edf3fa">
 <text x="26" y="37" font-size="24" font-weight="700" text-anchor="start">Each control retains its own value</text>
-<rect x="298" y="59" width="244" height="82" rx="11" fill="#fcf0d6" stroke="#8295a8"/>
+<rect x="298" y="59" width="244" height="82" rx="11" fill="#40321d" stroke="#687f98"/>
 <text x="420" y="87" font-size="20" font-weight="700" text-anchor="middle">External caller</text>
 <text x="420" y="112" font-size="17" font-weight="400" text-anchor="middle">No direct access to local value</text>
-<path d="M354 144 L229 176" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M486 144 L611 176" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="37" y="179" width="347" height="197" rx="11" fill="#fff" stroke="#8295a8"/>
-<rect x="456" y="179" width="347" height="197" rx="11" fill="#fff" stroke="#8295a8"/>
+<path d="M354 144 L229 176" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M486 144 L611 176" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="37" y="179" width="347" height="197" rx="11" fill="#152233" stroke="#687f98"/>
+<rect x="456" y="179" width="347" height="197" rx="11" fill="#152233" stroke="#687f98"/>
 <text x="210" y="208" font-size="21" font-weight="700" text-anchor="middle">FeatureControl A</text>
 <text x="630" y="208" font-size="21" font-weight="700" text-anchor="middle">FeatureControl B</text>
-<rect x="65" y="222" width="291" height="57" rx="11" fill="#e0f3ef" stroke="#8295a8"/>
+<rect x="65" y="222" width="291" height="57" rx="11" fill="#183932" stroke="#687f98"/>
 <text x="210.5" y="250" font-size="20" font-weight="700" text-anchor="middle">GetValue / SetValue</text>
-<rect x="484" y="222" width="291" height="57" rx="11" fill="#e0f3ef" stroke="#8295a8"/>
+<rect x="484" y="222" width="291" height="57" rx="11" fill="#183932" stroke="#687f98"/>
 <text x="629.5" y="250" font-size="20" font-weight="700" text-anchor="middle">GetValue / SetValue</text>
-<path d="M210 281 L210 303" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M630 281 L630 303" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="65" y="305" width="291" height="65" rx="11" fill="#eee8fa" stroke="#8295a8"/>
+<path d="M210 281 L210 303" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M630 281 L630 303" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="65" y="305" width="291" height="65" rx="11" fill="#362a4e" stroke="#687f98"/>
 <text x="210.5" y="333" font-size="20" font-weight="700" text-anchor="middle">Retained lexical scope</text>
 <text x="210.5" y="358" font-size="17" font-weight="400" text-anchor="middle">value = 4 · textbox A</text>
-<rect x="484" y="305" width="291" height="65" rx="11" fill="#eee8fa" stroke="#8295a8"/>
+<rect x="484" y="305" width="291" height="65" rx="11" fill="#362a4e" stroke="#687f98"/>
 <text x="629.5" y="333" font-size="20" font-weight="700" text-anchor="middle">Retained lexical scope</text>
 <text x="629.5" y="358" font-size="17" font-weight="400" text-anchor="middle">value = 0 · textbox B</text>
 </g>

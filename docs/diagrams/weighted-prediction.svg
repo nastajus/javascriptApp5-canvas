@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="365" viewBox="0 0 840 365" role="img" aria-labelledby="title desc">
 <title id="title">Prediction, residual and cost</title>
 <desc id="desc">Products for features 1, 3, 2 and weights 2, 1, 2 sum to 9. Subtract 11 for a residual of minus 2, which contributes 4 to cost.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#466480"/></marker></defs>
-<rect width="840" height="365" rx="16" fill="#f7f9fc"/>
-<g font-family="Arial, sans-serif" fill="#182e44">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#abbed5"/></marker></defs>
+<rect width="840" height="365" rx="16" fill="#0e1723"/>
+<g font-family="Arial, sans-serif" fill="#edf3fa">
 <text x="26" y="37" font-size="24" font-weight="700" text-anchor="start">Prediction, residual and cost</text>
-<rect x="25" y="61" width="418" height="276" rx="11" fill="#fff" stroke="#8295a8"/>
-<rect x="466" y="61" width="349" height="276" rx="11" fill="#fff" stroke="#8295a8"/>
+<rect x="25" y="61" width="418" height="276" rx="11" fill="#152233" stroke="#687f98"/>
+<rect x="466" y="61" width="349" height="276" rx="11" fill="#152233" stroke="#687f98"/>
 <text x="49" y="110" font-size="20" font-weight="700" text-anchor="start">Features</text>
 <text x="49" y="153" font-size="20" font-weight="700" text-anchor="start">Weights</text>
 <text x="49" y="224" font-size="20" font-weight="700" text-anchor="start">Products</text>
 <text x="200" y="110" font-size="20" font-weight="400" text-anchor="middle">1</text>
 <text x="200" y="153" font-size="20" font-weight="400" text-anchor="middle">× 2</text>
-<path d="M200 165 L200 200" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M200 165 L200 200" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
 <text x="200" y="224" font-size="20" font-weight="400" text-anchor="middle">2</text>
 <text x="287" y="110" font-size="20" font-weight="400" text-anchor="middle">3</text>
 <text x="287" y="153" font-size="20" font-weight="400" text-anchor="middle">× 1</text>
-<path d="M287 165 L287 200" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M287 165 L287 200" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
 <text x="287" y="224" font-size="20" font-weight="400" text-anchor="middle">3</text>
 <text x="374" y="110" font-size="20" font-weight="400" text-anchor="middle">2</text>
 <text x="374" y="153" font-size="20" font-weight="400" text-anchor="middle">× 2</text>
-<path d="M374 165 L374 200" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M374 165 L374 200" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
 <text x="374" y="224" font-size="20" font-weight="400" text-anchor="middle">4</text>
-<rect x="92" y="251" width="285" height="57" rx="11" fill="#e0f3ef" stroke="#8295a8"/>
+<rect x="92" y="251" width="285" height="57" rx="11" fill="#183932" stroke="#687f98"/>
 <text x="234.5" y="279" font-size="20" font-weight="700" text-anchor="middle">Sum → prediction 9</text>
-<path d="M511 255 L511 87" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M511 255 L780 255" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<circle cx="593" cy="112" r="6" fill="#b04435"/>
-<circle cx="593" cy="204" r="6" fill="#24816f"/>
-<path d="M593 124 L593 193" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M511 255 L511 87" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M511 255 L780 255" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="593" cy="112" r="6" fill="#ff947e"/>
+<circle cx="593" cy="204" r="6" fill="#66dfbc"/>
+<path d="M593 124 L593 193" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
 <text x="613" y="114" font-size="18" font-weight="400" text-anchor="start">Observed y = 11</text>
 <text x="613" y="160" font-size="18" font-weight="400" text-anchor="start">Residual = −2</text>
 <text x="613" y="208" font-size="18" font-weight="400" text-anchor="start">Predicted y = 9</text>

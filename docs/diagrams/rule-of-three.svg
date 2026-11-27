@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="432" viewBox="0 0 840 432" role="img" aria-labelledby="title desc">
 <title id="title">A shared starting point can lead to different outputs</title>
 <desc id="desc">Axis ticks and reference points start from canvas corners. The extracted GetCorner returns a plane point. The reference grid needs canvas pixels.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#466480"/></marker></defs>
-<rect width="840" height="432" rx="16" fill="#f7f9fc"/>
-<g font-family="Arial, sans-serif" fill="#182e44">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#abbed5"/></marker></defs>
+<rect width="840" height="432" rx="16" fill="#0e1723"/>
+<g font-family="Arial, sans-serif" fill="#edf3fa">
 <text x="26" y="37" font-size="24" font-weight="700" text-anchor="start">A shared starting point can lead to different outputs</text>
-<rect x="28" y="65" width="784" height="82" rx="11" fill="#e7f0fd" stroke="#8295a8"/>
+<rect x="28" y="65" width="784" height="82" rx="11" fill="#1d334d" stroke="#687f98"/>
 <text x="420" y="93" font-size="20" font-weight="700" text-anchor="middle">1 · Similar work</text>
 <text x="420" y="118" font-size="17" font-weight="400" text-anchor="middle">Canvas corner → data coordinates → snap to nearest unit</text>
-<path d="M420 149 L420 171" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="28" y="173" width="784" height="82" rx="11" fill="#fcf0d6" stroke="#8295a8"/>
+<path d="M420 149 L420 171" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="173" width="784" height="82" rx="11" fill="#40321d" stroke="#687f98"/>
 <text x="420" y="201" font-size="20" font-weight="700" text-anchor="middle">2 · Extracted GetCorner</text>
 <text x="420" y="226" font-size="17" font-weight="400" text-anchor="middle">The helper’s output is a snapped point in plane coordinates</text>
-<path d="M292 257 L229 283" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M548 257 L611 283" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="28" y="285" width="376" height="82" rx="11" fill="#e0f3ef" stroke="#8295a8"/>
+<path d="M292 257 L229 283" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M548 257 L611 283" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="285" width="376" height="82" rx="11" fill="#183932" stroke="#687f98"/>
 <text x="216" y="313" font-size="20" font-weight="700" text-anchor="middle">3 · Axis tick path</text>
 <text x="216" y="338" font-size="17" font-weight="400" text-anchor="middle">Keep GetCorner → plane pixels</text>
-<rect x="436" y="285" width="376" height="82" rx="11" fill="#eee8fa" stroke="#8295a8"/>
+<rect x="436" y="285" width="376" height="82" rx="11" fill="#362a4e" stroke="#687f98"/>
 <text x="624" y="313" font-size="20" font-weight="700" text-anchor="middle">3 · Reference grid path</text>
 <text x="624" y="338" font-size="17" font-weight="400" text-anchor="middle">Own conversion → canvas pixels</text>
 <text x="420" y="403" font-size="17" font-weight="400" text-anchor="middle">Will the callers change together, and do they need the same output?</text>

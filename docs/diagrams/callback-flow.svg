@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="485" viewBox="0 0 840 485" role="img" aria-labelledby="title desc">
 <title id="title">From the browser click to a redraw</title>
 <desc id="desc">Main registers a callback. FeatureControl receives a click, updates its value, and calls the supplied handler, which updates the weight and redraws.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#466480"/></marker></defs>
-<rect width="840" height="485" rx="16" fill="#f7f9fc"/>
-<g font-family="Arial, sans-serif" fill="#182e44">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#abbed5"/></marker></defs>
+<rect width="840" height="485" rx="16" fill="#0e1723"/>
+<g font-family="Arial, sans-serif" fill="#edf3fa">
 <text x="26" y="37" font-size="24" font-weight="700" text-anchor="start">From the browser click to a redraw</text>
-<rect x="24" y="60" width="425" height="388" rx="11" fill="#fff" stroke="#8295a8"/>
-<rect x="476" y="60" width="340" height="388" rx="11" fill="#fff" stroke="#8295a8"/>
+<rect x="24" y="60" width="425" height="388" rx="11" fill="#152233" stroke="#687f98"/>
+<rect x="476" y="60" width="340" height="388" rx="11" fill="#152233" stroke="#687f98"/>
 <text x="236" y="94" font-size="21" font-weight="700" text-anchor="middle">FeatureControl.js</text>
 <text x="646" y="94" font-size="21" font-weight="700" text-anchor="middle">main.js</text>
-<rect x="53" y="114" width="367" height="82" rx="11" fill="#eee8fa" stroke="#8295a8"/>
+<rect x="53" y="114" width="367" height="82" rx="11" fill="#362a4e" stroke="#687f98"/>
 <text x="236.5" y="142" font-size="20" font-weight="700" text-anchor="middle">DOM click → arrow handler</text>
 <text x="236.5" y="167" font-size="17" font-weight="400" text-anchor="middle">modifyValueBy(delta)</text>
-<path d="M236 198 L236 222" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="53" y="225" width="367" height="82" rx="11" fill="#e0f3ef" stroke="#8295a8"/>
+<path d="M236 198 L236 222" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="53" y="225" width="367" height="82" rx="11" fill="#183932" stroke="#687f98"/>
 <text x="236.5" y="253" font-size="20" font-weight="700" text-anchor="middle">SetValue</text>
 <text x="236.5" y="278" font-size="17" font-weight="400" text-anchor="middle">Update captured value and textbox</text>
-<path d="M236 309 L236 332" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="53" y="335" width="367" height="82" rx="11" fill="#eee8fa" stroke="#8295a8"/>
+<path d="M236 309 L236 332" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="53" y="335" width="367" height="82" rx="11" fill="#362a4e" stroke="#687f98"/>
 <text x="236.5" y="363" font-size="20" font-weight="700" text-anchor="middle">invokeChanged</text>
 <text x="236.5" y="388" font-size="17" font-weight="400" text-anchor="middle">OnControlChange() if present</text>
-<rect x="506" y="114" width="280" height="82" rx="11" fill="#fcf0d6" stroke="#8295a8"/>
+<rect x="506" y="114" width="280" height="82" rx="11" fill="#40321d" stroke="#687f98"/>
 <text x="646" y="142" font-size="20" font-weight="700" text-anchor="middle">Register during setup</text>
 <text x="646" y="167" font-size="17" font-weight="400" text-anchor="middle">Assign OnControlChange</text>
-<path d="M506 196 L432 335" fill="none" stroke="#466480" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M506 196 L432 335" fill="none" stroke="#abbed5" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
 <text x="601" y="248" font-size="17" font-weight="400" text-anchor="middle">Dashed line registers the handler</text>
-<path d="M421 378 L504 378" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="506" y="335" width="280" height="82" rx="11" fill="#e7f0fd" stroke="#8295a8"/>
+<path d="M421 378 L504 378" fill="none" stroke="#abbed5" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="506" y="335" width="280" height="82" rx="11" fill="#1d334d" stroke="#687f98"/>
 <text x="646" y="363" font-size="20" font-weight="700" text-anchor="middle">Run supplied callback</text>
 <text x="646" y="388" font-size="17" font-weight="400" text-anchor="middle">Set theta[i] → renderCanvases()</text>
 </g>
