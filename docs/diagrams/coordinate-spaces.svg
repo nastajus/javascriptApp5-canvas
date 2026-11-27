@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="432" viewBox="0 0 840 432" role="img" aria-labelledby="title desc">
+<title id="title">Same point, four coordinate spaces</title>
+<desc id="desc">Page and canvas axes point down. Subtract the page offset, divide by zoom, convert to the Y-up plane, then divide by scale and round.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#466480"/></marker></defs>
+<rect width="840" height="432" rx="16" fill="#f7f9fc"/>
+<g font-family="Arial, sans-serif" fill="#182e44">
+<text x="26" y="37" font-size="24" font-weight="700" text-anchor="start">Same point, four coordinate spaces</text>
+<rect x="24" y="67" width="165" height="225" rx="11" fill="#fff" stroke="#8295a8"/>
+<text x="106" y="100" font-size="21" font-weight="700" text-anchor="middle">Page</text>
+<path d="M61 131 L151 131" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M61 131 L61 233" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="152" y="122" font-size="17" font-weight="400" text-anchor="middle">X</text>
+<text x="49" y="232" font-size="17" font-weight="400" text-anchor="middle">Y</text>
+<text x="51" y="151" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<circle cx="114" cy="188" r="6" fill="#b04435"/>
+<text x="106" y="273" font-size="17" font-weight="400" text-anchor="middle">(221, 521)</text>
+<rect x="223" y="67" width="165" height="225" rx="11" fill="#fff" stroke="#8295a8"/>
+<text x="305" y="100" font-size="21" font-weight="700" text-anchor="middle">Canvas</text>
+<path d="M260 131 L350 131" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M260 131 L260 233" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="351" y="122" font-size="17" font-weight="400" text-anchor="middle">X</text>
+<text x="248" y="232" font-size="17" font-weight="400" text-anchor="middle">Y</text>
+<text x="250" y="151" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<circle cx="313" cy="188" r="6" fill="#b04435"/>
+<text x="305" y="273" font-size="17" font-weight="400" text-anchor="middle">(206, 484)</text>
+<rect x="422" y="67" width="165" height="225" rx="11" fill="#fff" stroke="#8295a8"/>
+<text x="504" y="100" font-size="21" font-weight="700" text-anchor="middle">Plane</text>
+<path d="M459 240 L549 240" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M459 240 L459 137" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="550" y="231" font-size="17" font-weight="400" text-anchor="middle">X</text>
+<text x="447" y="135" font-size="17" font-weight="400" text-anchor="middle">Y</text>
+<text x="449" y="260" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<circle cx="512" cy="172" r="6" fill="#b04435"/>
+<text x="504" y="273" font-size="17" font-weight="400" text-anchor="middle">(63, 58)</text>
+<rect x="621" y="67" width="165" height="225" rx="11" fill="#fff" stroke="#8295a8"/>
+<text x="703" y="100" font-size="21" font-weight="700" text-anchor="middle">Data</text>
+<path d="M658 240 L748 240" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M658 240 L658 137" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="749" y="231" font-size="17" font-weight="400" text-anchor="middle">X</text>
+<text x="646" y="135" font-size="17" font-weight="400" text-anchor="middle">Y</text>
+<text x="648" y="260" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<circle cx="711" cy="172" r="6" fill="#b04435"/>
+<text x="703" y="273" font-size="17" font-weight="400" text-anchor="middle">(2.1, 1.9)</text>
+<path d="M189 180 L221 180" fill="none" stroke="#466480" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M388 180 L420 180" fill="none" stroke="#466480" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M587 180 L619 180" fill="none" stroke="#466480" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="420" y="321" font-size="17" font-weight="400" text-anchor="middle">Page ↔ Canvas · subtract / add page offset (15, 37)</text>
+<text x="420" y="349" font-size="17" font-weight="400" text-anchor="middle">Canvas ↔ Plane · undo / apply zoom 2 outside the converters</text>
+<text x="420" y="377" font-size="17" font-weight="400" text-anchor="middle">GetCanvasToPlane / GetPlaneToCanvas · shift origin and flip Y</text>
+<text x="420" y="405" font-size="17" font-weight="400" text-anchor="middle">GetPlaneToData / GetDataToPlane · scale by 30, round on click</text>
+</g>
+</svg>

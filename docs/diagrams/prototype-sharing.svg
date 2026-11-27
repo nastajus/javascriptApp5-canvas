@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-labelledby="title desc">
+<title id="title">One prototype, two assignment timings</title>
+<desc id="desc">In the original, constructing a and b successively overwrites one shared property. After the refactor both instances resolve to the function assigned at script load.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#466480"/></marker></defs>
+<rect width="840" height="430" rx="16" fill="#f7f9fc"/>
+<g font-family="Arial, sans-serif" fill="#182e44">
+<text x="26" y="37" font-size="24" font-weight="700" text-anchor="start">One prototype, two assignment timings</text>
+<rect x="24" y="60" width="384" height="340" rx="11" fill="#fff" stroke="#8295a8"/>
+<rect x="432" y="60" width="384" height="340" rx="11" fill="#fff" stroke="#8295a8"/>
+<text x="216" y="94" font-size="21" font-weight="700" text-anchor="middle">Before · assignment inside</text>
+<text x="624" y="94" font-size="21" font-weight="700" text-anchor="middle">After · assignment outside</text>
+<rect x="107" y="117" width="218" height="82" rx="11" fill="#fcf0d6" stroke="#8295a8"/>
+<text x="216" y="145" font-size="20" font-weight="700" text-anchor="middle">1 · Construct a</text>
+<text x="216" y="170" font-size="17" font-weight="400" text-anchor="middle">slot holds function F₁</text>
+<path d="M216 201 L216 225" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="87" y="227" width="258" height="82" rx="11" fill="#fcf0d6" stroke="#8295a8"/>
+<text x="216" y="255" font-size="20" font-weight="700" text-anchor="middle">2 · Construct b</text>
+<text x="216" y="280" font-size="17" font-weight="400" text-anchor="middle">same slot now holds F₂</text>
+<path d="M216 311 L216 335" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="216" y="362" font-size="17" font-weight="400" text-anchor="middle">a and b both look up F₂</text>
+<rect x="474" y="117" width="300" height="82" rx="11" fill="#e0f3ef" stroke="#8295a8"/>
+<text x="624" y="145" font-size="20" font-weight="700" text-anchor="middle">Script loads</text>
+<text x="624" y="170" font-size="17" font-weight="400" text-anchor="middle">prototype slot gets function F₁</text>
+<rect x="453" y="240" width="152" height="57" rx="11" fill="#e7f0fd" stroke="#8295a8"/>
+<text x="529" y="268" font-size="20" font-weight="700" text-anchor="middle">Instance a</text>
+<rect x="643" y="240" width="152" height="57" rx="11" fill="#e7f0fd" stroke="#8295a8"/>
+<text x="719" y="268" font-size="20" font-weight="700" text-anchor="middle">Instance b</text>
+<path d="M529 238 L570 205" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M719 238 L678 205" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="624" y="338" font-size="17" font-weight="400" text-anchor="middle">Both lookups resolve to F₁</text>
+</g>
+</svg>

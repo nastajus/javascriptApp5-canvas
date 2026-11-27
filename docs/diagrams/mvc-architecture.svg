@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="416" viewBox="0 0 840 416" role="img" aria-labelledby="title desc">
+<title id="title">Who owns each part of the update?</title>
+<desc id="desc">FeatureControl signals main. Main updates model and invokes Graph.Render. Drawing reads model state, including through a global reference.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#466480"/></marker></defs>
+<rect width="840" height="416" rx="16" fill="#f7f9fc"/>
+<g font-family="Arial, sans-serif" fill="#182e44">
+<text x="26" y="37" font-size="24" font-weight="700" text-anchor="start">Who owns each part of the update?</text>
+<rect x="25" y="88" width="241" height="82" rx="11" fill="#eee8fa" stroke="#8295a8"/>
+<text x="145.5" y="116" font-size="20" font-weight="700" text-anchor="middle">Controller</text>
+<text x="145.5" y="141" font-size="17" font-weight="400" text-anchor="middle">FeatureControl.js</text>
+<rect x="306" y="88" width="228" height="82" rx="11" fill="#fcf0d6" stroke="#8295a8"/>
+<text x="420" y="116" font-size="20" font-weight="700" text-anchor="middle">Wiring</text>
+<text x="420" y="141" font-size="17" font-weight="400" text-anchor="middle">main.js</text>
+<rect x="574" y="88" width="241" height="82" rx="11" fill="#e7f0fd" stroke="#8295a8"/>
+<text x="694.5" y="116" font-size="20" font-weight="700" text-anchor="middle">Model</text>
+<text x="694.5" y="141" font-size="17" font-weight="400" text-anchor="middle">Model.js · ComplexLine.js</text>
+<path d="M268 129 L304 129" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M536 129 L572 129" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="286" y="77" font-size="17" font-weight="400" text-anchor="middle">signals</text>
+<text x="554" y="77" font-size="17" font-weight="400" text-anchor="middle">writes</text>
+<path d="M420 172 L420 258" fill="none" stroke="#466480" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="502" y="218" font-size="17" font-weight="400" text-anchor="middle">calls Render()</text>
+<rect x="306" y="260" width="228" height="82" rx="11" fill="#e0f3ef" stroke="#8295a8"/>
+<text x="420" y="288" font-size="20" font-weight="700" text-anchor="middle">View</text>
+<text x="420" y="313" font-size="17" font-weight="400" text-anchor="middle">Graph.js</text>
+<path d="M535 285 L690 174" fill="none" stroke="#466480" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="687" y="270" font-size="17" font-weight="400" text-anchor="middle">reads model to draw</text>
+<text x="687" y="298" font-size="17" font-weight="400" text-anchor="middle">includes global access</text>
+<text x="420" y="386" font-size="17" font-weight="400" text-anchor="middle">AxesControlPair is labeled View and binds navigation inputs.</text>
+</g>
+</svg>
